@@ -1,0 +1,25 @@
+# Исходные PDF и локальные базы (не публиковать в git)
+/sources/
+*.pdf
+*.db3
+
+# Собранная HTML-читалка (пересобирается скриптом tools/reader/build_reader.py)
+/reader/
+
+# Временные рабочие папки оцифровки и аудита
+/.sp*/
+/_tmp*/
+/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Резервные копии, логи и служебные файлы ОС
+*.bak
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

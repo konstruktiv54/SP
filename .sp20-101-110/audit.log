@@ -1,5 +1,0 @@
-WARNING: failed to clean up stale arg0 temp dirs: Отказано в доступе. (os error 5)
-WARNING: proceeding, even though we could not create PATH aliases: Отказано в доступе. (os error 5) at path "C:\\Users\\Konstruktiv54\\.codex\\tmp\\arg0-windows\\codex-arg0mJaKmQ"
-2026-12-02T14:34:42.160860Z  WARN codex_state::runtime: failed to open state db at C:\Users\Konstruktiv54\.codex\state_5.sqlite: failed to open state DB at C:\Users\Konstruktiv54\.codex\state_5.sqlite: error returned from database: (code: 14) unable to open database file
-2026-12-02T14:34:42.162075Z  WARN codex_rollout::state_db: failed to initialize state runtime: failed to initialize state runtime at C:\Users\Konstruktiv54\.codex: failed to open state DB at C:\Users\Konstruktiv54\.codex\state_5.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file
-Error: failed to initialize in-process app-server client: Отказано в доступе. (os error 5)
