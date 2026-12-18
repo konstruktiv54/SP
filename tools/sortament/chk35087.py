@@ -2,7 +2,7 @@
 python -X utf8 chk35087.py <папка с o-*.csv>"""
 import sys, re, glob, os
 from geom_ibeam import props
-LIS = r'D:/NormReader/ГОСТ 35087-2024/I ГОСТ 35087-2024.profiles.lis'
+LIS = r'D:/C_All/SP/sources/ГОСТ 35087-2024/I ГОСТ 35087-2024.profiles.lis'
 COLS = ['h', 'b', 's', 't', 'hw', 'bw', 'r', 'F', 'm', 'Ix', 'Wx', 'Sx', 'ix', 'Iy', 'Wy', 'Sy', 'iy']
 
 

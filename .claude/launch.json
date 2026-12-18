@@ -4,7 +4,7 @@
     {
       "name": "norm-reader",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "D:\\NormReader"],
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "D:\\C_All\\SP"],
       "port": 8765
     }
   ]

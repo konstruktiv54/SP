@@ -17,13 +17,16 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 import sortament
 
 HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
 DEF_VAULT = Path(r"D:\CloudDisk\Документы\ObsidianVault\Нормативы")
-DEF_OUT = Path(r"D:\NormReader")
+DEF_OUT = REPO / "reader"
+DEF_SOURCES = REPO / "sources"
 PANDOC = Path(os.environ.get("LOCALAPPDATA", "")) / "Pandoc" / "pandoc.exe"
 VER = str(int(time.time()))  # метка версии для обхода кэша браузера
 
@@ -84,16 +87,45 @@ class Doc:
 # ---------------------------------------------------------------- Markdown → HTML
 
 PAGE_LINK = re.compile(r"^\[Страница (\d+) исходного PDF\]\((\S+?)#page=(\d+)\)\s*$", re.M)
+PAGE_COMMENT = re.compile(r"^<!--\s*page:\s*(\d+)\s*-->\s*$", re.M)
 
 
-def prepare_markdown(doc):
+def load_sources_manifest(sources_dir):
+    if not sources_dir:
+        return {}
+    mf = sources_dir / "manifest.json"
+    if mf.is_file():
+        return json.loads(mf.read_text(encoding="utf-8"))
+    return {}
+
+
+def resolve_pdf_href(raw_base, doc, out, sources_dir, manifest):
+    if sources_dir and sources_dir.is_dir():
+        cand = manifest.get(doc.slug) or manifest.get(doc.short)
+        if cand:
+            p = sources_dir / cand
+            if p.is_file():
+                rel = Path(os.path.relpath(p, out)).as_posix()
+                return urllib.parse.quote(rel, safe="/")
+        if raw_base:
+            fname = urllib.parse.unquote(raw_base.rsplit("/", 1)[-1])
+            p = sources_dir / fname
+            if p.is_file():
+                rel = Path(os.path.relpath(p, out)).as_posix()
+                return urllib.parse.quote(rel, safe="/")
+    return raw_base
+
+
+def prepare_markdown(doc, out=None, sources_dir=None, manifest=None):
     parts = []
+    raw_base = None
+    manifest = manifest or {}
     for f in doc.files:
         text = f.read_text(encoding="utf-8")
         meta, body = parse_front(text)
         doc.meta_files.append((f.name, meta))
         doc.oboz = doc.oboz or meta.get("обозначение", "")
-        out = []
+        out_lines = []
         for line in body.splitlines():
             if line.startswith("# "):
                 doc.title = doc.title or line[2:].strip()
@@ -101,16 +133,29 @@ def prepare_markdown(doc):
             m = PAGE_LINK.match(line)
             if m:
                 n, base = m.group(1), m.group(2)
-                doc.pdf_base = doc.pdf_base or base
-                out.append(f'<div class="pg" id="pg-{n}"><a href="{base}#page={n}" target="_blank" '
-                           f'title="Открыть страницу {n} исходного PDF">стр. {n}</a></div>')
+                raw_base = raw_base or base
+                href = resolve_pdf_href(base, doc, out, sources_dir, manifest)
+                doc.pdf_base = doc.pdf_base or href
+                out_lines.append(f'<div class="pg" id="pg-{n}"><a href="{href}#page={n}" target="_blank" '
+                                 f'title="Открыть страницу {n} исходного PDF">стр. {n}</a></div>')
                 continue
-            out.append(line)
-        parts.append("\n".join(out))
+            mc = PAGE_COMMENT.match(line)
+            if mc:
+                n = mc.group(1)
+                href = doc.pdf_base or resolve_pdf_href(None, doc, out, sources_dir, manifest)
+                doc.pdf_base = doc.pdf_base or href
+                if href:
+                    out_lines.append(f'<div class="pg" id="pg-{n}"><a href="{href}#page={n}" target="_blank" '
+                                     f'title="Открыть страницу {n} исходного PDF">стр. {n}</a></div>')
+                else:
+                    out_lines.append(f'<div class="pg" id="pg-{n}">стр. {n}</div>')
+                continue
+            out_lines.append(line)
+        parts.append("\n".join(out_lines))
     md = "\n\n".join(parts)
-    if doc.pdf_base:
+    if raw_base:
         # ссылки на страницы своего PDF («Начало на странице 10») — внутрь документа
-        md = re.sub(r"\]\(" + re.escape(doc.pdf_base) + r"#page=(\d+)\)", r"](#pg-\1)", md)
+        md = re.sub(r"\]\(" + re.escape(raw_base) + r"#page=(\d+)\)", r"](#pg-\1)", md)
     md = md.replace("](images/", f"]({doc.slug}/images/")
     return md
 
@@ -634,6 +679,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--vault", type=Path, default=DEF_VAULT)
     ap.add_argument("--out", type=Path, default=DEF_OUT)
+    ap.add_argument("--sources", type=Path, default=DEF_SOURCES)
     ap.add_argument("--only", help="собрать только документы, чьё краткое обозначение содержит строку")
     a = ap.parse_args()
 
@@ -644,10 +690,11 @@ def main():
         docs = [d for d in docs if a.only in d.short]
     out = a.out
     (out / "assets").mkdir(parents=True, exist_ok=True)
+    manifest = load_sources_manifest(a.sources)
 
     t0 = time.time()
     for d in docs:
-        md = prepare_markdown(d)
+        md = prepare_markdown(d, out, a.sources, manifest)
         body, warn = run_pandoc(md)
         structure(d, body)
         print(f"{d.short:20} блоков {len(d.blocks):5}  пунктов {len(d.points):4}  таблиц {len(d.tables):3}  "
