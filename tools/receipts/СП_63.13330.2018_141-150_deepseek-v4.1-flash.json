@@ -1,0 +1,85 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 63.pdf",
+  "pages": "141-150",
+  "started": "2026-12-03T11:16:20",
+  "perPage": [
+    {
+      "page": 141,
+      "seconds": 14,
+      "prompt_tokens": 2573,
+      "completion_tokens": 2113,
+      "finish": "stop"
+    },
+    {
+      "page": 142,
+      "seconds": 8,
+      "prompt_tokens": 2951,
+      "completion_tokens": 1123,
+      "finish": "stop"
+    },
+    {
+      "page": 143,
+      "seconds": 6,
+      "prompt_tokens": 2678,
+      "completion_tokens": 923,
+      "finish": "stop"
+    },
+    {
+      "page": 144,
+      "seconds": 13,
+      "prompt_tokens": 3731,
+      "completion_tokens": 2308,
+      "finish": "stop"
+    },
+    {
+      "page": 145,
+      "seconds": 7,
+      "prompt_tokens": 2736,
+      "completion_tokens": 1137,
+      "finish": "stop"
+    },
+    {
+      "page": 146,
+      "seconds": 8,
+      "prompt_tokens": 3051,
+      "completion_tokens": 1297,
+      "finish": "stop"
+    },
+    {
+      "page": 147,
+      "seconds": 16,
+      "prompt_tokens": 3402,
+      "completion_tokens": 2650,
+      "finish": "stop"
+    },
+    {
+      "page": 148,
+      "seconds": 10.0,
+      "prompt_tokens": 2682,
+      "completion_tokens": 1372,
+      "finish": "stop"
+    },
+    {
+      "page": 149,
+      "seconds": 9.5,
+      "prompt_tokens": 3316,
+      "completion_tokens": 1500,
+      "finish": "stop"
+    },
+    {
+      "page": 150,
+      "seconds": 10.4,
+      "prompt_tokens": 3288,
+      "completion_tokens": 1557,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-03T11:24:44",
+  "prompt_tokens": 30408,
+  "completion_tokens": 15980,
+  "resumed": "2026-12-03T11:24:12",
+  "interruption": "TLS error on page 148. Retried pages 148–150.",
+  "first_seven_seconds_precision": "Whole seconds, recovered from console output."
+}

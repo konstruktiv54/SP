@@ -1,0 +1,82 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СтрКонструкции\\МГОиФ\\Основания и фундаменты\\Руководство по проектированию сваных фундаментов.pdf",
+  "pages": "111-120",
+  "started": "2026-12-12T18:57:22",
+  "perPage": [
+    {
+      "page": "111",
+      "seconds": 27.2,
+      "prompt_tokens": 8857,
+      "completion_tokens": 2776,
+      "finish": "stop"
+    },
+    {
+      "page": "112",
+      "seconds": 31.3,
+      "prompt_tokens": 10630,
+      "completion_tokens": 2802,
+      "finish": "stop"
+    },
+    {
+      "page": "113",
+      "seconds": 37.1,
+      "prompt_tokens": 16701,
+      "completion_tokens": 2836,
+      "finish": "stop"
+    },
+    {
+      "page": "114",
+      "seconds": 22.4,
+      "prompt_tokens": 10492,
+      "completion_tokens": 2549,
+      "finish": "stop"
+    },
+    {
+      "page": "115",
+      "seconds": 18.3,
+      "prompt_tokens": 9356,
+      "completion_tokens": 1729,
+      "finish": "stop"
+    },
+    {
+      "page": "116",
+      "seconds": 16.1,
+      "prompt_tokens": 8339,
+      "completion_tokens": 1394,
+      "finish": "stop"
+    },
+    {
+      "page": "117",
+      "seconds": 10.6,
+      "prompt_tokens": 9552,
+      "completion_tokens": 870,
+      "finish": "stop"
+    },
+    {
+      "page": "118",
+      "seconds": 12.2,
+      "prompt_tokens": 8143,
+      "completion_tokens": 1073,
+      "finish": "stop"
+    },
+    {
+      "page": "119",
+      "seconds": 17.1,
+      "prompt_tokens": 8832,
+      "completion_tokens": 1618,
+      "finish": "stop"
+    },
+    {
+      "page": "120",
+      "seconds": 30.6,
+      "prompt_tokens": 10632,
+      "completion_tokens": 3715,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-12T19:01:16",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

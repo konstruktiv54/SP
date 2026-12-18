@@ -1,0 +1,40 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 28.13330.2017-Zashchita-stroitelnykh-konstruktsiy-ot-korrozii-_s-Izmeneniyami-_-1_4_.pdf",
+  "pages": "121-124",
+  "started": "2026-12-08T20:15:10",
+  "perPage": [
+    {
+      "page": "121",
+      "seconds": 12.2,
+      "prompt_tokens": 5584,
+      "completion_tokens": 994,
+      "finish": "stop"
+    },
+    {
+      "page": "122",
+      "seconds": 6.5,
+      "prompt_tokens": 5900,
+      "completion_tokens": 382,
+      "finish": "stop"
+    },
+    {
+      "page": "123",
+      "seconds": 5.7,
+      "prompt_tokens": 5190,
+      "completion_tokens": 234,
+      "finish": "stop"
+    },
+    {
+      "page": "124",
+      "seconds": 6.3,
+      "prompt_tokens": 5188,
+      "completion_tokens": 311,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-08T20:15:46",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

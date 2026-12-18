@@ -1,0 +1,47 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП_513_1325800_2022_Анкерные_крепления_к_бетону_Правила_проектирования.pdf",
+  "pages": "31-35",
+  "started": "2026-12-03T13:57:24",
+  "perPage": [
+    {
+      "page": 31,
+      "seconds": 20.8,
+      "prompt_tokens": 2346,
+      "completion_tokens": 3580,
+      "finish": "stop"
+    },
+    {
+      "page": 32,
+      "seconds": 10.1,
+      "prompt_tokens": 3175,
+      "completion_tokens": 1568,
+      "finish": "stop"
+    },
+    {
+      "page": 33,
+      "seconds": 50.6,
+      "prompt_tokens": 3468,
+      "completion_tokens": 8192,
+      "finish": "length"
+    },
+    {
+      "page": 34,
+      "seconds": 8.5,
+      "prompt_tokens": 3088,
+      "completion_tokens": 1438,
+      "finish": "stop"
+    },
+    {
+      "page": 35,
+      "seconds": 18.3,
+      "prompt_tokens": 2894,
+      "completion_tokens": 3182,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-03T13:59:16",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

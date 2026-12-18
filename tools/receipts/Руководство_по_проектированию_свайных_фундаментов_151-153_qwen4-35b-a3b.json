@@ -1,0 +1,33 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СтрКонструкции\\МГОиФ\\Основания и фундаменты\\Руководство по проектированию сваных фундаментов.pdf",
+  "pages": "151-153",
+  "started": "2026-12-12T19:05:12",
+  "perPage": [
+    {
+      "page": "151",
+      "seconds": 13.4,
+      "prompt_tokens": 7540,
+      "completion_tokens": 880,
+      "finish": "stop"
+    },
+    {
+      "page": "152",
+      "seconds": 5.9,
+      "prompt_tokens": 6997,
+      "completion_tokens": 360,
+      "finish": "stop"
+    },
+    {
+      "page": "153",
+      "seconds": 26.5,
+      "prompt_tokens": 9137,
+      "completion_tokens": 2663,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-12T19:06:00",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

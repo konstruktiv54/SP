@@ -1,0 +1,82 @@
+{
+  "model": "qwen3.8-max",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 16.13330.2017 Стальные конструкции (изм. 1-6).pdf",
+  "pages": "71-80",
+  "started": "2026-11-30T14:56:54",
+  "perPage": [
+    {
+      "page": 71,
+      "seconds": 101.0,
+      "prompt_tokens": 3794,
+      "completion_tokens": 4001,
+      "finish": "stop"
+    },
+    {
+      "page": 72,
+      "seconds": 253.3,
+      "prompt_tokens": 4380,
+      "completion_tokens": 10280,
+      "finish": "stop"
+    },
+    {
+      "page": 73,
+      "seconds": 93.3,
+      "prompt_tokens": 4363,
+      "completion_tokens": 3713,
+      "finish": "stop"
+    },
+    {
+      "page": 74,
+      "seconds": 192.3,
+      "prompt_tokens": 4130,
+      "completion_tokens": 7429,
+      "finish": "stop"
+    },
+    {
+      "page": 75,
+      "seconds": 55.1,
+      "prompt_tokens": 4273,
+      "completion_tokens": 2115,
+      "finish": "stop"
+    },
+    {
+      "page": 76,
+      "seconds": 123.2,
+      "prompt_tokens": 3994,
+      "completion_tokens": 5065,
+      "finish": "stop"
+    },
+    {
+      "page": 77,
+      "seconds": 199.5,
+      "prompt_tokens": 4210,
+      "completion_tokens": 8229,
+      "finish": "stop"
+    },
+    {
+      "page": 78,
+      "seconds": 163.0,
+      "prompt_tokens": 4253,
+      "completion_tokens": 7180,
+      "finish": "stop"
+    },
+    {
+      "page": 79,
+      "seconds": 118.1,
+      "prompt_tokens": 4283,
+      "completion_tokens": 4926,
+      "finish": "stop"
+    },
+    {
+      "page": 80,
+      "seconds": 216.0,
+      "prompt_tokens": 4522,
+      "completion_tokens": 9960,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-11-30T15:22:15",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

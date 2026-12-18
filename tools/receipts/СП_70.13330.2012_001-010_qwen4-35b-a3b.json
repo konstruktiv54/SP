@@ -1,0 +1,82 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП70 оригинал\\СП70.13330.2012 Несущие и ограждающие конструкции.pdf",
+  "pages": "1-10",
+  "started": "2026-12-08T20:11:13",
+  "perPage": [
+    {
+      "page": "1",
+      "seconds": 4.5,
+      "prompt_tokens": 4811,
+      "completion_tokens": 133,
+      "finish": "stop"
+    },
+    {
+      "page": "2",
+      "seconds": 9.0,
+      "prompt_tokens": 5445,
+      "completion_tokens": 589,
+      "finish": "stop"
+    },
+    {
+      "page": "3",
+      "seconds": 10.2,
+      "prompt_tokens": 6016,
+      "completion_tokens": 902,
+      "finish": "stop"
+    },
+    {
+      "page": "4",
+      "seconds": 11.4,
+      "prompt_tokens": 5981,
+      "completion_tokens": 953,
+      "finish": "stop"
+    },
+    {
+      "page": "5",
+      "seconds": 10.8,
+      "prompt_tokens": 5757,
+      "completion_tokens": 791,
+      "finish": "stop"
+    },
+    {
+      "page": "6",
+      "seconds": 9.7,
+      "prompt_tokens": 5616,
+      "completion_tokens": 638,
+      "finish": "stop"
+    },
+    {
+      "page": "7",
+      "seconds": 7.7,
+      "prompt_tokens": 5976,
+      "completion_tokens": 626,
+      "finish": "stop"
+    },
+    {
+      "page": "8",
+      "seconds": 10.3,
+      "prompt_tokens": 6025,
+      "completion_tokens": 897,
+      "finish": "stop"
+    },
+    {
+      "page": "9",
+      "seconds": 9.5,
+      "prompt_tokens": 6149,
+      "completion_tokens": 878,
+      "finish": "stop"
+    },
+    {
+      "page": "10",
+      "seconds": 11.4,
+      "prompt_tokens": 6083,
+      "completion_tokens": 884,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-08T20:12:56",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

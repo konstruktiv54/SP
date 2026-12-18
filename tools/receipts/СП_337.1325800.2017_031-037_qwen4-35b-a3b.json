@@ -1,0 +1,61 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП SP-337.1325800.2017-Konstruktsii-zhelezobetonnye-sborno_monolitnye.-Pravila-proektirovaniya.pdf",
+  "pages": "31-37",
+  "started": "2026-12-06T22:10:01",
+  "perPage": [
+    {
+      "page": "31",
+      "seconds": 5.1,
+      "prompt_tokens": 5104,
+      "completion_tokens": 567,
+      "finish": "stop"
+    },
+    {
+      "page": "32",
+      "seconds": 6.5,
+      "prompt_tokens": 5951,
+      "completion_tokens": 869,
+      "finish": "stop"
+    },
+    {
+      "page": "33",
+      "seconds": 6.4,
+      "prompt_tokens": 5908,
+      "completion_tokens": 975,
+      "finish": "stop"
+    },
+    {
+      "page": "34",
+      "seconds": 5.2,
+      "prompt_tokens": 5755,
+      "completion_tokens": 538,
+      "finish": "stop"
+    },
+    {
+      "page": "35",
+      "seconds": 4.3,
+      "prompt_tokens": 5562,
+      "completion_tokens": 393,
+      "finish": "stop"
+    },
+    {
+      "page": "36",
+      "seconds": 3.9,
+      "prompt_tokens": 5170,
+      "completion_tokens": 133,
+      "finish": "stop"
+    },
+    {
+      "page": "37",
+      "seconds": 9.3,
+      "prompt_tokens": 5233,
+      "completion_tokens": 393,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-06T22:10:47",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}
