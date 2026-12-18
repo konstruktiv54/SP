@@ -1,0 +1,82 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 260.1325800.2023- Конструкции ЛСТК.pdf",
+  "pages": "41-50",
+  "started": "2026-12-05T21:40:47",
+  "perPage": [
+    {
+      "page": "41",
+      "seconds": 7.6,
+      "prompt_tokens": 2445,
+      "completion_tokens": 1117,
+      "finish": "stop"
+    },
+    {
+      "page": "42",
+      "seconds": 9.3,
+      "prompt_tokens": 2799,
+      "completion_tokens": 1384,
+      "finish": "stop"
+    },
+    {
+      "page": "43",
+      "seconds": 21.9,
+      "prompt_tokens": 3121,
+      "completion_tokens": 3610,
+      "finish": "stop"
+    },
+    {
+      "page": "44",
+      "seconds": 11.3,
+      "prompt_tokens": 3188,
+      "completion_tokens": 1480,
+      "finish": "stop"
+    },
+    {
+      "page": "45",
+      "seconds": 18.3,
+      "prompt_tokens": 3010,
+      "completion_tokens": 3062,
+      "finish": "stop"
+    },
+    {
+      "page": "46",
+      "seconds": 16.2,
+      "prompt_tokens": 3389,
+      "completion_tokens": 2751,
+      "finish": "stop"
+    },
+    {
+      "page": "47",
+      "seconds": 11.6,
+      "prompt_tokens": 3024,
+      "completion_tokens": 1799,
+      "finish": "stop"
+    },
+    {
+      "page": "48",
+      "seconds": 12.1,
+      "prompt_tokens": 2734,
+      "completion_tokens": 1561,
+      "finish": "stop"
+    },
+    {
+      "page": "49",
+      "seconds": 10.9,
+      "prompt_tokens": 2983,
+      "completion_tokens": 1934,
+      "finish": "stop"
+    },
+    {
+      "page": "50",
+      "seconds": 11.8,
+      "prompt_tokens": 3183,
+      "completion_tokens": 1698,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-05T21:43:05",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

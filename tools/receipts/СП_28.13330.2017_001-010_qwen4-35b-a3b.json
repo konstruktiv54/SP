@@ -1,0 +1,82 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 28.13330.2017-Zashchita-stroitelnykh-konstruktsiy-ot-korrozii-_s-Izmeneniyami-_-1_4_.pdf",
+  "pages": "1-10",
+  "started": "2026-12-08T11:32:25",
+  "perPage": [
+    {
+      "page": "1",
+      "seconds": 9.0,
+      "prompt_tokens": 5600,
+      "completion_tokens": 890,
+      "finish": "stop"
+    },
+    {
+      "page": "2",
+      "seconds": 12.0,
+      "prompt_tokens": 6479,
+      "completion_tokens": 1264,
+      "finish": "stop"
+    },
+    {
+      "page": "3",
+      "seconds": 12.7,
+      "prompt_tokens": 6647,
+      "completion_tokens": 1486,
+      "finish": "stop"
+    },
+    {
+      "page": "4",
+      "seconds": 9.9,
+      "prompt_tokens": 6517,
+      "completion_tokens": 1230,
+      "finish": "stop"
+    },
+    {
+      "page": "5",
+      "seconds": 9.2,
+      "prompt_tokens": 6014,
+      "completion_tokens": 914,
+      "finish": "stop"
+    },
+    {
+      "page": "6",
+      "seconds": 9.0,
+      "prompt_tokens": 5923,
+      "completion_tokens": 823,
+      "finish": "stop"
+    },
+    {
+      "page": "7",
+      "seconds": 9.1,
+      "prompt_tokens": 5960,
+      "completion_tokens": 859,
+      "finish": "stop"
+    },
+    {
+      "page": "8",
+      "seconds": 6.7,
+      "prompt_tokens": 5776,
+      "completion_tokens": 726,
+      "finish": "stop"
+    },
+    {
+      "page": "9",
+      "seconds": 7.8,
+      "prompt_tokens": 6026,
+      "completion_tokens": 890,
+      "finish": "stop"
+    },
+    {
+      "page": "10",
+      "seconds": 8.0,
+      "prompt_tokens": 6012,
+      "completion_tokens": 840,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-08T11:34:07",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

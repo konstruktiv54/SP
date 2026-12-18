@@ -1,0 +1,82 @@
+{
+  "model": "qwen3.8-max",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 63.pdf",
+  "pages": "61-70",
+  "started": "2026-12-02T23:21:19",
+  "perPage": [
+    {
+      "page": 61,
+      "seconds": 138.8,
+      "prompt_tokens": 4099,
+      "completion_tokens": 6882,
+      "finish": "stop"
+    },
+    {
+      "page": 62,
+      "seconds": 69.2,
+      "prompt_tokens": 4266,
+      "completion_tokens": 3407,
+      "finish": "stop"
+    },
+    {
+      "page": 63,
+      "seconds": 231.3,
+      "prompt_tokens": 4100,
+      "completion_tokens": 10032,
+      "finish": "stop"
+    },
+    {
+      "page": 64,
+      "seconds": 274.3,
+      "prompt_tokens": 4465,
+      "completion_tokens": 12289,
+      "finish": "stop"
+    },
+    {
+      "page": 65,
+      "seconds": 139.4,
+      "prompt_tokens": 4793,
+      "completion_tokens": 6219,
+      "finish": "stop"
+    },
+    {
+      "page": 66,
+      "seconds": 267.8,
+      "prompt_tokens": 4834,
+      "completion_tokens": 11626,
+      "finish": "stop"
+    },
+    {
+      "page": 67,
+      "seconds": 110.1,
+      "prompt_tokens": 4322,
+      "completion_tokens": 5148,
+      "finish": "stop"
+    },
+    {
+      "page": 68,
+      "seconds": 110.8,
+      "prompt_tokens": 4695,
+      "completion_tokens": 5319,
+      "finish": "stop"
+    },
+    {
+      "page": 69,
+      "seconds": 41.1,
+      "prompt_tokens": 4482,
+      "completion_tokens": 1995,
+      "finish": "stop"
+    },
+    {
+      "page": 70,
+      "seconds": 101.4,
+      "prompt_tokens": 4160,
+      "completion_tokens": 4728,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-02T23:46:10",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

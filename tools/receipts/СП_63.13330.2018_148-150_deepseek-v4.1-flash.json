@@ -1,0 +1,33 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 63.pdf",
+  "pages": "148-150",
+  "started": "2026-12-03T11:24:12",
+  "perPage": [
+    {
+      "page": 148,
+      "seconds": 10.0,
+      "prompt_tokens": 2682,
+      "completion_tokens": 1372,
+      "finish": "stop"
+    },
+    {
+      "page": 149,
+      "seconds": 9.5,
+      "prompt_tokens": 3316,
+      "completion_tokens": 1500,
+      "finish": "stop"
+    },
+    {
+      "page": 150,
+      "seconds": 10.4,
+      "prompt_tokens": 3288,
+      "completion_tokens": 1557,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-03T11:24:44",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

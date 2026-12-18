@@ -1,0 +1,152 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\Пособия\\Основания и фундаменты\\Пособие по проектированию ЖБ ростверков свайных фундаментов под колонны зданий и сооружений к СНиП 2.03.01-84 dnl12407.pdf",
+  "pages": "1-10",
+  "started": "2026-12-05T19:36:32",
+  "perPage": [
+    {
+      "page": "1 (левая половина разворота)",
+      "seconds": 6.6,
+      "prompt_tokens": 3894,
+      "completion_tokens": 60,
+      "finish": "stop"
+    },
+    {
+      "page": "1 (правая половина разворота)",
+      "seconds": 6.4,
+      "prompt_tokens": 3954,
+      "completion_tokens": 242,
+      "finish": "stop"
+    },
+    {
+      "page": "2 (левая половина разворота)",
+      "seconds": 4.6,
+      "prompt_tokens": 4136,
+      "completion_tokens": 460,
+      "finish": "stop"
+    },
+    {
+      "page": "2 (правая половина разворота)",
+      "seconds": 5.2,
+      "prompt_tokens": 4354,
+      "completion_tokens": 577,
+      "finish": "stop"
+    },
+    {
+      "page": "3 (левая половина разворота)",
+      "seconds": 5.4,
+      "prompt_tokens": 4308,
+      "completion_tokens": 639,
+      "finish": "stop"
+    },
+    {
+      "page": "3 (правая половина разворота)",
+      "seconds": 5.5,
+      "prompt_tokens": 4387,
+      "completion_tokens": 603,
+      "finish": "stop"
+    },
+    {
+      "page": "4 (левая половина разворота)",
+      "seconds": 5.7,
+      "prompt_tokens": 4409,
+      "completion_tokens": 673,
+      "finish": "stop"
+    },
+    {
+      "page": "4 (правая половина разворота)",
+      "seconds": 5.6,
+      "prompt_tokens": 4369,
+      "completion_tokens": 324,
+      "finish": "stop"
+    },
+    {
+      "page": "5 (левая половина разворота)",
+      "seconds": 5.7,
+      "prompt_tokens": 4217,
+      "completion_tokens": 300,
+      "finish": "stop"
+    },
+    {
+      "page": "5 (правая половина разворота)",
+      "seconds": 5.4,
+      "prompt_tokens": 4192,
+      "completion_tokens": 336,
+      "finish": "stop"
+    },
+    {
+      "page": "6 (левая половина разворота)",
+      "seconds": 5.2,
+      "prompt_tokens": 4229,
+      "completion_tokens": 447,
+      "finish": "stop"
+    },
+    {
+      "page": "6 (правая половина разворота)",
+      "seconds": 5.7,
+      "prompt_tokens": 4347,
+      "completion_tokens": 715,
+      "finish": "stop"
+    },
+    {
+      "page": "7 (левая половина разворота)",
+      "seconds": 4.7,
+      "prompt_tokens": 4452,
+      "completion_tokens": 528,
+      "finish": "stop"
+    },
+    {
+      "page": "7 (правая половина разворота)",
+      "seconds": 5.9,
+      "prompt_tokens": 4422,
+      "completion_tokens": 792,
+      "finish": "stop"
+    },
+    {
+      "page": "8 (левая половина разворота)",
+      "seconds": 3.4,
+      "prompt_tokens": 4426,
+      "completion_tokens": 72,
+      "finish": "stop"
+    },
+    {
+      "page": "8 (правая половина разворота)",
+      "seconds": 5.4,
+      "prompt_tokens": 3966,
+      "completion_tokens": 623,
+      "finish": "stop"
+    },
+    {
+      "page": "9 (левая половина разворота)",
+      "seconds": 4.2,
+      "prompt_tokens": 4483,
+      "completion_tokens": 209,
+      "finish": "stop"
+    },
+    {
+      "page": "9 (правая половина разворота)",
+      "seconds": 7.3,
+      "prompt_tokens": 4103,
+      "completion_tokens": 1382,
+      "finish": "stop"
+    },
+    {
+      "page": "10 (левая половина разворота)",
+      "seconds": 5.1,
+      "prompt_tokens": 4903,
+      "completion_tokens": 424,
+      "finish": "stop"
+    },
+    {
+      "page": "10 (правая половина разворота)",
+      "seconds": 5.3,
+      "prompt_tokens": 4317,
+      "completion_tokens": 588,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-05T19:38:35",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

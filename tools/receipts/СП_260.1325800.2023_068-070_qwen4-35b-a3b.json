@@ -1,0 +1,33 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 260.1325800.2023- Конструкции ЛСТК.pdf",
+  "pages": "68-70",
+  "started": "2026-12-05T22:42:43",
+  "perPage": [
+    {
+      "page": "68",
+      "seconds": 5.6,
+      "prompt_tokens": 5072,
+      "completion_tokens": 571,
+      "finish": "stop"
+    },
+    {
+      "page": "69",
+      "seconds": 5.7,
+      "prompt_tokens": 5914,
+      "completion_tokens": 806,
+      "finish": "stop"
+    },
+    {
+      "page": "70",
+      "seconds": 5.8,
+      "prompt_tokens": 5626,
+      "completion_tokens": 570,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-05T22:43:02",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

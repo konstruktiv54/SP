@@ -1,0 +1,82 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП_513_1325800_2022_Анкерные_крепления_к_бетону_Правила_проектирования.pdf",
+  "pages": "11-20",
+  "started": "2026-12-03T13:57:17",
+  "perPage": [
+    {
+      "page": 11,
+      "seconds": 5.9,
+      "prompt_tokens": 2483,
+      "completion_tokens": 730,
+      "finish": "stop"
+    },
+    {
+      "page": 12,
+      "seconds": 9.0,
+      "prompt_tokens": 2615,
+      "completion_tokens": 1627,
+      "finish": "stop"
+    },
+    {
+      "page": 13,
+      "seconds": 5.9,
+      "prompt_tokens": 2727,
+      "completion_tokens": 1116,
+      "finish": "stop"
+    },
+    {
+      "page": 14,
+      "seconds": 6.0,
+      "prompt_tokens": 2669,
+      "completion_tokens": 1196,
+      "finish": "stop"
+    },
+    {
+      "page": 15,
+      "seconds": 20.5,
+      "prompt_tokens": 2966,
+      "completion_tokens": 3908,
+      "finish": "stop"
+    },
+    {
+      "page": 16,
+      "seconds": 8.8,
+      "prompt_tokens": 3169,
+      "completion_tokens": 1744,
+      "finish": "stop"
+    },
+    {
+      "page": 17,
+      "seconds": 13.8,
+      "prompt_tokens": 3105,
+      "completion_tokens": 2188,
+      "finish": "stop"
+    },
+    {
+      "page": 18,
+      "seconds": 11.9,
+      "prompt_tokens": 3320,
+      "completion_tokens": 1917,
+      "finish": "stop"
+    },
+    {
+      "page": 19,
+      "seconds": 9.2,
+      "prompt_tokens": 3230,
+      "completion_tokens": 1704,
+      "finish": "stop"
+    },
+    {
+      "page": 20,
+      "seconds": 12.5,
+      "prompt_tokens": 3303,
+      "completion_tokens": 2220,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-03T13:59:08",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

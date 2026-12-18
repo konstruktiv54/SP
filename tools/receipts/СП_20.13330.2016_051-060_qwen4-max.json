@@ -1,0 +1,82 @@
+{
+  "model": "qwen4-max",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП 20.13330.2016 изм. 1, 2, 3, 4, 5, 6 Нагрузки и воздействия.pdf",
+  "pages": "51-60",
+  "started": "2026-12-01T15:50:41",
+  "perPage": [
+    {
+      "page": 51,
+      "seconds": 30.6,
+      "prompt_tokens": 5298,
+      "completion_tokens": 1891,
+      "finish": "stop"
+    },
+    {
+      "page": 52,
+      "seconds": 13.7,
+      "prompt_tokens": 5432,
+      "completion_tokens": 1150,
+      "finish": "stop"
+    },
+    {
+      "page": 53,
+      "seconds": 16.2,
+      "prompt_tokens": 5316,
+      "completion_tokens": 1185,
+      "finish": "stop"
+    },
+    {
+      "page": 54,
+      "seconds": 8.4,
+      "prompt_tokens": 5132,
+      "completion_tokens": 570,
+      "finish": "stop"
+    },
+    {
+      "page": 55,
+      "seconds": 21.2,
+      "prompt_tokens": 5387,
+      "completion_tokens": 1772,
+      "finish": "stop"
+    },
+    {
+      "page": 56,
+      "seconds": 6.0,
+      "prompt_tokens": 5292,
+      "completion_tokens": 206,
+      "finish": "stop"
+    },
+    {
+      "page": 57,
+      "seconds": 18.3,
+      "prompt_tokens": 5019,
+      "completion_tokens": 1304,
+      "finish": "stop"
+    },
+    {
+      "page": 58,
+      "seconds": 16.0,
+      "prompt_tokens": 5344,
+      "completion_tokens": 1287,
+      "finish": "stop"
+    },
+    {
+      "page": 59,
+      "seconds": 9.9,
+      "prompt_tokens": 5325,
+      "completion_tokens": 733,
+      "finish": "stop"
+    },
+    {
+      "page": 60,
+      "seconds": 13.5,
+      "prompt_tokens": 5199,
+      "completion_tokens": 1060,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-01T15:53:22",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

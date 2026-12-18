@@ -1,0 +1,82 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "pdf": "D:\\_Библиотека\\СНиП\\СП SP-337.1325800.2017-Konstruktsii-zhelezobetonnye-sborno_monolitnye.-Pravila-proektirovaniya.pdf",
+  "pages": "21-30",
+  "started": "2026-12-06T22:09:00",
+  "perPage": [
+    {
+      "page": "21",
+      "seconds": 5.7,
+      "prompt_tokens": 5266,
+      "completion_tokens": 738,
+      "finish": "stop"
+    },
+    {
+      "page": "22",
+      "seconds": 4.4,
+      "prompt_tokens": 5507,
+      "completion_tokens": 400,
+      "finish": "stop"
+    },
+    {
+      "page": "23",
+      "seconds": 5.2,
+      "prompt_tokens": 5599,
+      "completion_tokens": 748,
+      "finish": "stop"
+    },
+    {
+      "page": "24",
+      "seconds": 5.9,
+      "prompt_tokens": 5767,
+      "completion_tokens": 643,
+      "finish": "stop"
+    },
+    {
+      "page": "25",
+      "seconds": 6.0,
+      "prompt_tokens": 5657,
+      "completion_tokens": 529,
+      "finish": "stop"
+    },
+    {
+      "page": "26",
+      "seconds": 4.9,
+      "prompt_tokens": 5445,
+      "completion_tokens": 485,
+      "finish": "stop"
+    },
+    {
+      "page": "27",
+      "seconds": 5.3,
+      "prompt_tokens": 5671,
+      "completion_tokens": 569,
+      "finish": "stop"
+    },
+    {
+      "page": "28",
+      "seconds": 5.6,
+      "prompt_tokens": 5732,
+      "completion_tokens": 791,
+      "finish": "stop"
+    },
+    {
+      "page": "29",
+      "seconds": 6.1,
+      "prompt_tokens": 6009,
+      "completion_tokens": 921,
+      "finish": "stop"
+    },
+    {
+      "page": "30",
+      "seconds": 4.9,
+      "prompt_tokens": 5671,
+      "completion_tokens": 578,
+      "finish": "stop"
+    }
+  ],
+  "finished": "2026-12-06T22:10:01",
+  "prompt_tokens": null,
+  "completion_tokens": null
+}
